@@ -7,7 +7,7 @@ BASE URL
 ### [회원가입]
 ### [로그인]
 ### [회원탈퇴]
-### [사람추가]
+### [사람추가](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%82%AC%EB%9E%8C%EC%B6%94%EA%B0%80)
 ### [얼굴추가]
 ### [사람삭제]
 ### [얼굴삭제]
