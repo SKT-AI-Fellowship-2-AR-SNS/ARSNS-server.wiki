@@ -10,7 +10,6 @@ BASE URL
 ### [사람추가&얼굴추가](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%82%AC%EB%9E%8C%EC%B6%94%EA%B0%80)
 ### [사람삭제]
 ### [얼굴삭제]
-### [상대방 팔로우/팔로우 취소]
 
 <br>
 
@@ -18,6 +17,7 @@ BASE URL
 ### [얼굴인식]
 ### [현재 감지된 인물 목록 조회]
 ### [현재 위치 불러오기]
+### [상대방 팔로우/팔로우 취소]
 
 <br>
 
