@@ -17,7 +17,7 @@ BASE URL
 # 메인(Main)
 ### [얼굴인식]
 ### [현재 감지된 인물 목록 조회]
-### [현재 위치 불러오기]
+### [현재 위치 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%ED%98%84%EC%9E%AC-%EC%9C%84%EC%B9%98-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 ### [상대방 팔로우/팔로우 취소]
 
 <br>
