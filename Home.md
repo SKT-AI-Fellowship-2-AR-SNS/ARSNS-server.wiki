@@ -11,7 +11,7 @@ BASE URL
 ### [사람삭제]
 ### [얼굴삭제]
 ### [친구목록 조회](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B9%9C%EA%B5%AC%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
-### [내 프로필 수정]
+### [내 프로필 수정](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EB%82%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 
 <br>
 
