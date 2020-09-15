@@ -17,7 +17,7 @@
     - [현재 감지된 인물 추억 불러오기]
     - [현재 감지된 인물 이름 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%ED%98%84%EC%9E%AC-%EA%B0%90%EC%A7%80%EB%90%9C-%EC%9D%B8%EB%AC%BC-%EC%9D%B4%EB%A6%84-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
     - [현재 위치 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%ED%98%84%EC%9E%AC-%EC%9C%84%EC%B9%98-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
-    - [상대방 팔로우/팔로우 취소](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%83%81%EB%8C%80%EB%B0%A9-%ED%8C%94%EB%A1%9C%EC%9A%B0---%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
+    - [상대방 팔로우/팔로우 취소](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%83%81%EB%8C%80%EB%B0%A9-%ED%8C%94%EB%A1%9C%EC%9A%B0-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
 
 - 히스토리(History)
 
