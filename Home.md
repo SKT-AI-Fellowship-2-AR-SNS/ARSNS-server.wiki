@@ -31,7 +31,7 @@ BASE URL
 ### [현재 감지된 인물 추억 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EB%AA%A9%EB%A1%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 ### [내 추억 삭제](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EB%82%B4-%EC%B6%94%EC%96%B5-%EC%82%AD%EC%A0%9C)
 ### [추억 좋아요/좋아요 취소](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
-### [추억 댓글달기]
+### [추억 댓글달기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EB%8C%93%EA%B8%80%EB%8B%AC%EA%B8%B0)
 ### [추억 댓글 불러오기]
 ### [추억 댓글삭제]
 
