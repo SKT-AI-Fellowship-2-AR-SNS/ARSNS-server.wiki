@@ -26,7 +26,7 @@ BASE URL
 # 히스토리(History)
 ### [히스토리 저장하기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
 ### [추억 목록 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EB%AA%A9%EB%A1%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
-### [추억 상세보기]
+### [추억 상세보기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 ### [현재 감지된 인물 추억 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EB%AA%A9%EB%A1%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 ### [내 추억 삭제](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EB%82%B4-%EC%B6%94%EC%96%B5-%EC%82%AD%EC%A0%9C)
 ### [추억 좋아요/좋아요 취소](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
