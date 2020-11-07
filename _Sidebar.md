@@ -21,6 +21,7 @@
 
 - 히스토리(History)
 
+    - [태그 리스트 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%ED%83%9C%EA%B7%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
     - [히스토리 저장하기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
     - [추억 목록 불러오기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EB%AA%A9%EB%A1%9D-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
     - [추억 상세보기](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%B6%94%EC%96%B5-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
