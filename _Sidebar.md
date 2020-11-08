@@ -3,7 +3,6 @@
 - 유저(Users)
 
     - [회원가입&로그인]
-    - [회원탈퇴]
     - [사람추가](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%82%AC%EB%9E%8C%EC%B6%94%EA%B0%80)
     - [얼굴추가](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%96%BC%EA%B5%B4%EC%B6%94%EA%B0%80)
     - [유저 팔로우/팔로우 취소](https://github.com/SKT-AI-Fellowship-2-AR-SNS/ARSNS-server/wiki/%EC%9C%A0%EC%A0%80-%ED%8C%94%EB%A1%9C%EC%9A%B0-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
